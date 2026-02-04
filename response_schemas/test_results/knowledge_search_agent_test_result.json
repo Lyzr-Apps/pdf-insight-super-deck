@@ -1,0 +1,27 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "698291714a42b7afb79ee79b",
+  "test_message": "What are the key topics covered in the documents?",
+  "expected_purpose": "knowledge_search",
+  "timestamp": "2026-02-04T00:24:04.863072",
+  "is_valid_json": true,
+  "validation_errors": [],
+  "actual_response": {
+    "status": "success",
+    "result": {
+      "answer": "I couldn't find specific information about the key topics covered in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "follow_up_suggestions": [
+        "Try rephrasing your question",
+        "Ask about related topics"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-10T23:04:06Z"
+    }
+  },
+  "raw_response": "{\n  \"status\": \"success\",\n  \"result\": {\n    \"answer\": \"I couldn't find specific information about the key topics covered in the uploaded documents.\",\n    \"sources\": [],\n    \"confidence\": 0.0,\n    \"related_topics\": [],\n    \"follow_up_suggestions\": [\"Try rephrasing your question\", \"Ask about related topics\"]\n  },\n  \"metadata\": {\n    \"agent_name\": \"Knowledge Search Agent\",\n    \"timestamp\": \"2024-06-10T23:04:06Z\"\n  }\n}"
+}

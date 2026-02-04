@@ -1,0 +1,64 @@
+{
+  "agent_name": "Knowledge Search Agent",
+  "agent_id": "698291714a42b7afb79ee79b",
+  "agent_purpose": "research",
+  "description": "Returns comprehensive answers with source citations, confidence scores, related topics, and follow-up suggestions from PDF knowledge base",
+  "response_schema": {
+    "status": "string",
+    "result": {
+      "answer": "string",
+      "sources": [
+        "any"
+      ],
+      "confidence": "number",
+      "related_topics": [
+        "any"
+      ],
+      "follow_up_suggestions": [
+        "string"
+      ]
+    },
+    "metadata": {
+      "agent_name": "string",
+      "timestamp": "string"
+    }
+  },
+  "example_response": {
+    "status": "success",
+    "result": {
+      "answer": "I couldn't find specific information about the key topics covered in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "follow_up_suggestions": [
+        "Try rephrasing your question",
+        "Ask about related topics"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-10T23:04:06Z"
+    }
+  },
+  "is_actual_tested": true,
+  "test_timestamp": "2026-02-04T00:24:04.864483",
+  "test_message_used": "Research a sample topic for testing",
+  "actual_test_response": {
+    "status": "success",
+    "result": {
+      "answer": "I couldn't find specific information about the key topics covered in the uploaded documents.",
+      "sources": [],
+      "confidence": 0.0,
+      "related_topics": [],
+      "follow_up_suggestions": [
+        "Try rephrasing your question",
+        "Ask about related topics"
+      ]
+    },
+    "metadata": {
+      "agent_name": "Knowledge Search Agent",
+      "timestamp": "2024-06-10T23:04:06Z"
+    }
+  },
+  "test_passed": true
+}

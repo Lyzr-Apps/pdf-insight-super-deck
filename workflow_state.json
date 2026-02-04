@@ -1,0 +1,22 @@
+{
+  "workflow_status": "complete",
+  "agents_created": 1,
+  "agents": [
+    {
+      "agent_id": "698291714a42b7afb79ee79b",
+      "agent_name": "Knowledge Search Agent",
+      "status": "active",
+      "has_knowledge_base": true,
+      "rag_id": "6982915e7311df9b1f064395"
+    }
+  ],
+  "knowledge_bases": [
+    {
+      "rag_id": "6982915e7311df9b1f064395",
+      "rag_name": "userpdfdocumentsru1x",
+      "name": "User PDF Documents",
+      "status": "ready"
+    }
+  ],
+  "last_updated": "2026-02-04T00:00:00Z"
+}
